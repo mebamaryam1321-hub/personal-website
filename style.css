@@ -447,3 +447,21 @@ h1 span {
     --border: #2a4060;
     color: var(--text);
 }
+#form-note.error { color: #f87171; }
+#form-note.success { color: #22c55e; }
+#back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 75px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+#back-to-top.show { display: block; }
